@@ -1,0 +1,30 @@
+{
+  "agent_id": "support_bot_deepgram_openai_cartesia",
+  "pipeline_type": "cascaded",
+  "stt": {
+    "provider": "Deepgram",
+    "params": {
+      "language": "en-US",
+      "model": "nova-2"
+    }
+  },
+  "llm": {
+    "provider": "OpenAI",
+    "params": {
+      "model": "gpt-4o"
+    }
+  },
+  "tts": {
+    "provider": "Cartesia",
+    "params": {
+      "voice_id": "79a125e8-cd45-4c13-8a67-188112f4dd22",
+      "language": "en",
+      "model_id": "sonic-english"
+    }
+  },
+  "transport": {
+    "type": "websocket",
+    "host": "0.0.0.0",
+    "port": 8765
+  }
+}

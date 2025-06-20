@@ -1,0 +1,16 @@
+{
+  "agent_id": "realtime_bot_openai",
+  "pipeline_type": "speech-to-speech",
+  "sts": {
+    "provider": "OpenAIRealtime",
+    "params": {
+      "model": "gpt-4o-realtime-preview",
+      "voice": "alloy"
+    }
+  },
+  "transport": {
+    "type": "websocket",
+    "host": "0.0.0.0",
+    "port": 8766
+  }
+}

@@ -1,0 +1,35 @@
+# FastAPI and Web Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+python-multipart>=0.0.6
+
+# Pipecat AI Framework with essential extras
+pipecat-ai[cartesia,openai,silero,websocket,deepgram,mem0,elevenlabs,sarvam,soundfile,tracing]==0.0.71
+
+# Database
+motor>=3.7.1
+pymongo>=4.6.0
+odmantic>=1.0.0
+
+# AI Service Providers
+openai>=1.0.0
+anthropic>=0.54.0
+deepgram-sdk>=3.0.0
+google-generativeai>=0.3.0
+
+# Configuration and Validation
+jsonschema>=4.0.0
+
+# Observability and Monitoring
+langfuse>=2.0.0
+
+# Communication Services
+plivo>=4.0.0
+
+# Optional extras for specific features:
+# For Daily.co transport: pip install pipecat-ai[daily]
+# For Azure services: pip install pipecat-ai[azure]  
+# For Ultravox STS: pip install pipecat-ai[ultravox]
+# For additional TTS: pip install pipecat-ai[playht,xtts]

@@ -1,0 +1,28 @@
+{
+  "agent_id": "multilingual_bot_whisper_anthropic_elevenlabs",
+  "pipeline_type": "cascaded",
+  "stt": {
+    "provider": "Whisper",
+    "params": {
+      "model": "base"
+    }
+  },
+  "llm": {
+    "provider": "Anthropic",
+    "params": {
+      "model": "claude-3-5-sonnet-20241022"
+    }
+  },
+  "tts": {
+    "provider": "ElevenLabs",
+    "params": {
+      "voice_id": "EXAVITQu4vr4xnSDxMaL",
+      "model": "eleven_turbo_v2_5"
+    }
+  },
+  "transport": {
+    "type": "websocket",
+    "host": "0.0.0.0",
+    "port": 8767
+  }
+}

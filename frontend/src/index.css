@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scrollbar-width: none !important;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("./assets/fonts/source-sans-pro/SourceSansPro-Regular.otf")
+    format("opentype");
+}
+
+@font-face {
+  font-family: "Source Sans Pro SemiBold";
+  src: url("./assets/fonts/source-sans-pro/SourceSansPro-Semibold.otf")
+    format("opentype");
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/Inter/static/Inter-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Red Hat Display";
+  src: url("./assets/fonts/Red_Hat_Display/static/RedHatDisplay-Regular.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: "Source Sans three";
+  src: url("./assets/fonts/Source_Sans_3/static/SourceSans3-Regular.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("./assets/fonts/Plus_Jakarta_Sans/static/PlusJakartaSans-Regular.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans Bold";
+  src: url("./assets/fonts/Plus_Jakarta_Sans/static/PlusJakartaSans-Bold.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans SemiBold";
+  src: url("./assets/fonts/Plus_Jakarta_Sans/static/PlusJakartaSans-SemiBold.ttf");
+}
+
+@font-face {
+  font-family: "Aldrich";
+  src: url("./assets/fonts/Aldrich/Aldrich-Regular.ttf");
+}
+
+@font-face {
+  font-family: "Passion One";
+  src: url("./assets/fonts/Passion_One/PassionOne-Bold.ttf");
+}
+
+@font-face {
+  font-family: "Noticia";
+  src: url("./assets/fonts/Noticia_Text/NoticiaText-Regular.ttf");
+}

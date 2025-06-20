@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AgentConfig",
+  "type": "object",
+  "properties": {
+    "agent_id": { "type": "string" },
+    "stt": {
+      "type": "object",
+      "properties": {
+        "provider": { "type": "string" },
+        "params": { "type": "object" }
+      },
+      "required": ["provider"]
+    },
+    "llm": {
+      "type": "object",
+      "properties": {
+        "provider": { "type": "string" },
+        "params": { "type": "object" }
+      },
+      "required": ["provider"]
+    },
+    "tts": {
+      "type": "object",
+      "properties": {
+        "provider": { "type": "string" },
+        "params": { "type": "object" }
+      },
+      "required": ["provider"]
+    },
+    "sts": {
+      "type": "object",
+      "properties": {
+        "provider": { "type": "string" },
+        "params": { "type": "object" }
+      }
+    },
+    "transport": { "type": "string" },
+    "pipeline_type": { "type": "string" },
+    "config_version": { "type": "string" }
+  },
+  "required": ["agent_id", "stt", "llm", "tts", "transport", "pipeline_type"]
+}
